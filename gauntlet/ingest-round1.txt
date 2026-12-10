@@ -1,0 +1,27 @@
+files touched:
+- apps/server/src/rest.ts
+- apps/server/src/rest.test.ts
+
+corepack pnpm test
+exit code: 0
+
+> graduation-day-live@0.1.0 test C:\Users\wankidd\analytics\proyek\cursor
+> vitest run && node scripts/check-secrets.mjs
+
+
+ RUN  v2.1.9 C:/Users/wankidd/analytics/proyek/cursor
+
+ ✓ packages/shared/src/hash.test.ts (2 tests) 7ms
+ ✓ packages/shared/src/candles.test.ts (2 tests) 7ms
+ ✓ packages/shared/src/credit.test.ts (2 tests) 5ms
+ ✓ packages/shared/src/commentary.test.ts (3 tests) 8ms
+ ✓ packages/shared/src/schemas.test.ts (3 tests) 11ms
+ ✓ packages/shared/src/events.test.ts (8 tests) 22ms
+ ✓ apps/server/src/rest.test.ts (1 test) 15ms
+
+ Test Files  7 passed (7)
+      Tests  21 passed (21)
+   Start at  07:00:36
+   Duration  3.24s (transform 918ms, setup 0ms, collect 2.55s, tests 73ms, environment 2ms, prepare 4.36s)
+
+secrets check ok (.env ignored, no CG- keys in tracked files)

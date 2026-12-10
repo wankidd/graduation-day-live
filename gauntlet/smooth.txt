@@ -1,0 +1,1 @@
+Files touched: apps/web/src/Overlay.tsx, apps/web/src/Chart.tsx, apps/web/src/styles.css, apps/web/src/layout.css, gauntlet/smooth.txt.

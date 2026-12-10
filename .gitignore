@@ -1,0 +1,36 @@
+# secrets — never commit
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+id.json
+*-keypair.json
+settler.json
+.keys/
+
+# deps and build
+node_modules/
+dist/
+build/
+.turbo/
+target/
+.anchor/
+test-ledger/
+
+# sqlite
+*.db
+*.db-wal
+*.db-shm
+data/
+
+# logs / os / editor
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ts
+*.tsbuildinfo

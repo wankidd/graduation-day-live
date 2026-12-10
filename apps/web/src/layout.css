@@ -1,0 +1,53 @@
+/* Measured layout of the approved comp. Positions are percentages of the 1280×720 frame. */
+:root {
+  --r-field-x: 90.630%; --r-field-y: 1.390%; --r-field-w: 7.030%; --r-field-h: 12.500%;
+  --r-masthead-x: 2.500%; --r-masthead-y: 3.890%; --r-masthead-w: 46.880%; --r-masthead-h: 11.810%;
+  --r-masthead-cap: 68px; --r-masthead-font: 94px; --r-masthead-family: 'League Gothic'; --r-masthead-weight: 400;
+  --r-live-tape-x: 0.000%; --r-live-tape-y: 21.390%; --r-live-tape-w: 17.970%; --r-live-tape-h: 25.000%;
+  --r-live-label-x: 3.750%; --r-live-label-y: 28.890%; --r-live-label-w: 12.110%; --r-live-label-h: 9.720%;
+  --r-live-label-cap: 43px; --r-live-label-font: 61px;
+  --r-ticker-rail-x: 0.000%; --r-ticker-rail-y: 22.500%; --r-ticker-rail-w: 57.810%; --r-ticker-rail-h: 25.280%;
+  --r-ticker-cells-x: 15.521%; --r-ticker-cells-y: 24.630%; --r-ticker-cells-w: 42.299%; --r-ticker-cells-h: 18.613%;
+  --r-ticker-x: var(--r-ticker-cells-x); --r-ticker-y: var(--r-ticker-cells-y); --r-ticker-w: var(--r-ticker-cells-w); --r-ticker-h: var(--r-ticker-cells-h);
+  --r-ticker-cap: 3px; --r-ticker-font: 5px;
+  --r-candle-rail-x: 57.660%; --r-candle-rail-y: 22.500%; --r-candle-rail-w: 42.340%; --r-candle-rail-h: 25.280%;
+  --r-candles-x: 58.494%; --r-candles-y: 25.834%; --r-candles-w: 40.571%; --r-candles-h: 17.779%;
+  --r-trim-name-frame-x: 17.030%; --r-trim-name-frame-y: 44.720%; --r-trim-name-frame-w: 13.280%; --r-trim-name-frame-h: 38.890%;
+  --r-trim-name-x: 18.120%; --r-trim-name-y: 54.440%; --r-trim-name-w: 10.940%; --r-trim-name-h: 21.530%;
+  --r-trim-name-cap: 34px; --r-trim-name-font: 49px;
+  --r-trim-facts-frame-x: 30.310%; --r-trim-facts-frame-y: 44.720%; --r-trim-facts-frame-w: 14.450%; --r-trim-facts-frame-h: 38.890%;
+  --r-trim-facts-x: 30.940%; --r-trim-facts-y: 50.280%; --r-trim-facts-w: 12.500%; --r-trim-facts-h: 27.080%;
+  --r-trim-facts-cap: 15px; --r-trim-facts-font: 22px;
+  --r-trim-caption-frame-frame-x: 45.940%; --r-trim-caption-frame-frame-y: 44.720%; --r-trim-caption-frame-frame-w: 14.840%; --r-trim-caption-frame-frame-h: 46.940%;
+  --r-trim-caption-frame-view-x: 47.270%; --r-trim-caption-frame-view-y: 49.310%; --r-trim-caption-frame-view-w: 12.110%; --r-trim-caption-frame-view-h: 34.720%;
+  --r-trim-caption-frame-pin-x: 49.610%; --r-trim-caption-frame-pin-y: 44.170%; --r-trim-caption-frame-pin-w: 6.250%; --r-trim-caption-frame-pin-h: 8.610%;
+  --r-trim-caption-x: 47.500%; --r-trim-caption-y: 52.500%; --r-trim-caption-w: 11.330%; --r-trim-caption-h: 29.170%;
+  --r-trim-caption-cap: 15px; --r-trim-caption-font: 22px;
+  --r-attribution-x: 18.750%; --r-attribution-y: 92.780%; --r-attribution-w: 62.500%; --r-attribution-h: 4.170%;
+  --r-attribution-cap: 15px; --r-attribution-font: 22px;
+}
+
+.r-field { position: absolute; left: var(--r-field-x); top: var(--r-field-y); width: var(--r-field-w); height: var(--r-field-h); }
+.r-masthead { position: absolute; left: var(--r-masthead-x); top: var(--r-masthead-y); width: var(--r-masthead-w); height: var(--r-masthead-h); }
+.r-live-tape { position: absolute; left: var(--r-live-tape-x); top: var(--r-live-tape-y); width: var(--r-live-tape-w); height: var(--r-live-tape-h); }
+.r-live-label { position: absolute; left: var(--r-live-label-x); top: var(--r-live-label-y); width: var(--r-live-label-w); height: var(--r-live-label-h); }
+.r-ticker-rail { position: absolute; left: var(--r-ticker-rail-x); top: var(--r-ticker-rail-y); width: var(--r-ticker-rail-w); height: var(--r-ticker-rail-h); }
+.r-ticker-cells { position: absolute; left: var(--r-ticker-cells-x); top: var(--r-ticker-cells-y); width: var(--r-ticker-cells-w); height: var(--r-ticker-cells-h); }
+.r-ticker { position: absolute; left: var(--r-ticker-x); top: var(--r-ticker-y); width: var(--r-ticker-w); height: var(--r-ticker-h); }
+.r-candle-rail { position: absolute; left: var(--r-candle-rail-x); top: var(--r-candle-rail-y); width: var(--r-candle-rail-w); height: var(--r-candle-rail-h); }
+.r-candles { position: absolute; left: var(--r-candles-x); top: var(--r-candles-y); width: var(--r-candles-w); height: var(--r-candles-h); }
+/* Openings in candle-rail.png, placed as percentages of the frame. */
+.r-film-window { position: absolute; top: 25.834%; height: 17.779%; overflow: hidden; }
+.r-film-window-1 { left: 58.494%; width: 9.425%; }
+.r-film-window-2 { left: 68.804%; width: 9.480%; }
+.r-film-window-3 { left: 79.169%; width: 9.480%; }
+.r-film-window-4 { left: 89.534%; width: 9.531%; }
+.r-trim-name-frame { position: absolute; left: var(--r-trim-name-frame-x); top: var(--r-trim-name-frame-y); width: var(--r-trim-name-frame-w); height: var(--r-trim-name-frame-h); }
+.r-trim-name { position: absolute; left: var(--r-trim-name-x); top: var(--r-trim-name-y); width: var(--r-trim-name-w); height: var(--r-trim-name-h); }
+.r-trim-facts-frame { position: absolute; left: var(--r-trim-facts-frame-x); top: var(--r-trim-facts-frame-y); width: var(--r-trim-facts-frame-w); height: var(--r-trim-facts-frame-h); }
+.r-trim-facts { position: absolute; left: var(--r-trim-facts-x); top: var(--r-trim-facts-y); width: var(--r-trim-facts-w); height: var(--r-trim-facts-h); }
+.r-trim-caption-frame-frame { position: absolute; left: var(--r-trim-caption-frame-frame-x); top: var(--r-trim-caption-frame-frame-y); width: var(--r-trim-caption-frame-frame-w); height: var(--r-trim-caption-frame-frame-h); }
+.r-trim-caption-frame-view { position: absolute; left: var(--r-trim-caption-frame-view-x); top: var(--r-trim-caption-frame-view-y); width: var(--r-trim-caption-frame-view-w); height: var(--r-trim-caption-frame-view-h); }
+.r-trim-caption-frame-pin { position: absolute; left: var(--r-trim-caption-frame-pin-x); top: var(--r-trim-caption-frame-pin-y); width: var(--r-trim-caption-frame-pin-w); height: var(--r-trim-caption-frame-pin-h); }
+.r-trim-caption { position: absolute; left: var(--r-trim-caption-x); top: var(--r-trim-caption-y); width: var(--r-trim-caption-w); height: var(--r-trim-caption-h); }
+.r-attribution { position: absolute; left: var(--r-attribution-x); top: var(--r-attribution-y); width: var(--r-attribution-w); height: var(--r-attribution-h); }

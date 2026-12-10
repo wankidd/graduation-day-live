@@ -1,0 +1,46 @@
+{
+  "title": "Choose the composition",
+  "question": "Cutting Bench is locked. Which composition should the overlay build against? Say what should carry forward, what feels false, or if we should combine or revise.",
+  "options": [
+    {
+      "id": "option-one",
+      "kind": "assigned",
+      "label": "Select rail on black",
+      "kicker": "OPTION ONE",
+      "lineage": "Film select rail and hanging trims",
+      "thesis": "One rail on black: the ticker is punched cells, events hang as trims below.",
+      "palette": ["#000000", "#ff6a00", "#ffffff"],
+      "materials": ["coarse film grain", "orange tape flags", "sprocket pitch"],
+      "viewport": "LIVE flag, twelve-cell SLNGOOR window, candles on the rail, hung fact trims, caption.",
+      "risk": "Reads as a NLE, not a live show, if the rail dominates.",
+      "comp": ".impeccable/mocks/decision/challenger-bench.webp"
+    },
+    {
+      "id": "option-two",
+      "kind": "grounded",
+      "label": "Orange field rail",
+      "kicker": "GOES FURTHER",
+      "lineage": "Grain-orange cutting bench as the ground",
+      "thesis": "The orange field is the entire park; one rail crosses it at a single height.",
+      "palette": ["#ff5a1f", "#0a0a0a", "#f2f2f2"],
+      "materials": ["orange grain surface", "perforated rail", "hung trims"],
+      "viewport": "Orange ground, LIVE tape on the rail, SLNGOOR at park scale, trims below, attribution on the bench edge.",
+      "risk": "The field can swallow the facts if the rail sits too high.",
+      "comp": ".impeccable/mocks/comp-2.webp"
+    },
+    {
+      "id": "option-three",
+      "kind": "grounded",
+      "label": "Punched window",
+      "kicker": "STRANGER",
+      "lineage": "One lit frame in a plane of unlit cells",
+      "thesis": "Waiting is unlit sprocket cells; a graduation punches one window forward.",
+      "palette": ["#0a0a0a", "#ff6a00", "#e8e4dc"],
+      "materials": ["unlit cells", "punched window", "trims of unequal length"],
+      "viewport": "Ghost cells across 16:9, one punched THE WHITE BULL window, LIVE tape, hanging keepers and misses.",
+      "risk": "If the ghost cells stay decorative, it collapses to a poster with a frame.",
+      "comp": ".impeccable/mocks/comp-3.webp"
+    }
+  ],
+  "steer": true
+}
